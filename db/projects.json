@@ -1,0 +1,5 @@
+[
+ {"slug":"faculty-substitution","title":"Smart Faculty Substitution System","description":"A Python scheduler that picks substitute faculty by timetable availability, subject match and workload, then notifies them on WhatsApp through the Twilio API. Works from CSV timetable data.","tech":["Python","CSV","Twilio WhatsApp API"],"url":"https://github.com/vutukuruvasavi/faculty-substitution-management-system","position":1},
+ {"slug":"vims-portal","title":"VIMS Portal: Employee Authentication","description":"A responsive neumorphic login portal with employee code and password, randomized grid-value verification, client-side validation and sign-out.","tech":["HTML","CSS","JavaScript"],"url":"https://github.com/vutukuruvasavi/vims-portal/tree/main","position":2},
+ {"slug":"color-memory-game","title":"Color Memory Game","description":"Remember and repeat growing color sequences, with score and level progression, animations and a game-over state.","tech":["HTML","CSS","JavaScript"],"url":"https://github.com/vutukuruvasavi/color-memory-game/tree/main","position":3}
+]
